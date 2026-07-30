@@ -2,27 +2,26 @@
 
 **Part Time Super Hero, Full Time Problem Solver.**
 
-I'm Robert Yeager. I run [Fusion Data Company](https://fusiondataco.com), an AI-native web development agency in Las Vegas. I build production platforms for real businesses: voice-agent CRMs, e-commerce storefronts, lead engines, and command-center dashboards. Everything here ships to a live URL, not a demo folder.
+I'm Robert Yeager. I run [Fusion Data Company](https://fusiondataco.com), an AI native web development agency in Las Vegas. I build production platforms for real businesses: voice agent CRMs, ecommerce storefronts, lead engines, and command center dashboards. Everything here ships to a live URL, not a demo folder.
 
 ## What I build
 
-- **AI voice agents** wired into real CRMs - they answer the phone, qualify leads, book appointments, and look up customer history while the owner sleeps
+- **AI voice agents** wired into real CRMs, so they answer the phone, qualify leads, book appointments, and look up customer history while the owner sleeps
 - **Client platforms** for trades, auto service, pools, fencing, fitness, insurance education, and cannabis cultivation
-- **White-label systems** - build once, deploy many. One codebase, isolated data, per-client branding
-- **Agent infrastructure** - MCP servers, multi-tenant lead services, and autonomous build pipelines
+- **White label systems**, built once and deployed many. One codebase, isolated data, per client branding
+- **Agent infrastructure**: MCP servers, multi tenant lead services, and autonomous build pipelines
 
-## Featured projects
+## Open source
 
 | Project | What it is |
 |---------|-----------|
-| [FusionClaw](https://github.com/Fusion-Data-Company/FusionClaw) | Open-source agent-native business OS. CRM, ops, finance, and content with 234 MCP tools. Bring your own AI agent. [fusionclaw.app](https://fusionclaw.app) |
-| [fusion-skills](https://github.com/Fusion-Data-Company/fusion-skills) | Multi-tenant speed-to-lead service. Voice agent posts a lead, Sandler scoring fires, CRM callback lands in under 30 seconds |
-| [rapport](https://github.com/Fusion-Data-Company/rapport) | Mackay 66 relationship engine. Automated, hyper-personalized milestone emails for any business |
-| [lutherpools-app](https://github.com/Fusion-Data-Company/lutherpools-app) | Production Expo/React Native customer app for a live service business |
+| [80/20 Launch Audit](https://github.com/Fusion-Data-Company/fusion-launchaudit) | Your AI built the easy 80%. This finds the 20% that ships broken, with proof. A deep launch readiness audit that drives your running app in a real browser and tries to break in: broken access control, unguarded admin APIs, leaked secrets, missing headers, a11y, SEO. Runs inside the coding agent you already pay for, Claude Code, Cursor or Codex. No API key, no hosted backend, your code never leaves your machine. MIT. [Free instant grader](https://launch-audit-platform.vercel.app/landing) |
+| [FusionClaw](https://github.com/Fusion-Data-Company/FusionClaw) | Open source agent native business OS. CRM, operations, finance, and content on one Postgres database, exposed as 234 MCP tools so your own agent can actually run the business instead of talking about it. Bring your own agent. MIT, self host free. [fusionclaw.app](https://fusionclaw.app) |
+| [Bristol OS](https://github.com/Fusion-Data-Company/bristol-os) | Client work shipped in the open. A one paste Claude setup that turns Claude into a research and underwriting teammate for an institutional multifamily developer. No download, no account, no command line. MIT |
 
 ## Stack
 
-Next.js 15 / TypeScript / Tailwind / Neon PostgreSQL / Drizzle ORM / Clerk / Vercel / ElevenLabs / OpenRouter / Expo
+Next.js / TypeScript / Tailwind / Neon PostgreSQL / Drizzle ORM / Clerk / Vercel / ElevenLabs / OpenRouter / Expo
 
 ## How I work
 
